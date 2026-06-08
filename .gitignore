@@ -1,0 +1,8 @@
+# 环境变量
+.env
+# 日志、向量库
+logs/
+faiss_db/
+# Python 缓存
+__pycache__/
+*.pyc

@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  ai-chat:
+    build: .
+    container_name: ai-chat-container
+    ports:
+      - "5000:5000"
+    volumes:
+      # 挂载你的 .env 文件、日志和向量库
+      - ./ai-backend/.env:/app/.env
+      - ./ai-backend/logs:/app/logs
+      - ./ai-backend/faiss_db:/app/faiss_db
+    restart: always
