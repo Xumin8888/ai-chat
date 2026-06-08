@@ -20,35 +20,40 @@
 ```bash
 git clone https://github.com/Xumin8888/ai-chat.git
 cd ai-chat
+```
 步骤 2：配置并启动后端
 进入后端目录
-bash
+```bash
 运行
 cd ai-backend
+```
 安装依赖
-bash
+```bash
 运行
 pip install -r requirements.txt
+```
 配置 API 密钥
 复制 .env.example 文件，并重命名为 .env
 在 .env 文件中填入你申请的各大模型 API 密钥
 启动后端服务
-bash
+```bash
 运行
 python app.py
+```
 看到 Running on http://0.0.0.0:5000 即表示启动成功，请勿关闭此终端。
 步骤 3：配置并启动前端
 新开一个终端，执行以下命令：
-bash
+```bash
 运行
 cd ai-front
 npm install
 npm run dev
+```
 看到 Local: http://localhost:5173/ 即表示前端启动成功。
 步骤 4：访问项目
 打开浏览器，访问 http://localhost:5173，即可开始使用！
 📁 项目结构
-plaintext
+```plaintext
 ai-chat/
 ├── ai-backend/      # Flask后端服务
 │   ├── app.py       # 主程序入口
@@ -59,6 +64,7 @@ ai-chat/
 ├── Dockerfile       # Docker构建文件
 ├── docker-compose.yml # Docker一键部署配置
 └── README.md        # 项目说明文档
+```
 📝 开源说明
 本项目仅用于学习与交流，API 密钥请自行申请并妥善保管，请勿泄露。
 欢迎提交 Issue 和 Pull Request，一起完善这个项目！
